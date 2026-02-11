@@ -1,0 +1,683 @@
+-- ts file was generated at discord.gg/25ms
+
+local genv = getgenv()
+local fenv = getfenv()
+local _call5 = game:GetService('TweenService')
+
+game:GetService('UserInputService')
+
+local _call9 = game:GetService('RunService')
+
+game:GetService('CoreGui')
+game:GetService('Players').LocalPlayer:WaitForChild('PlayerGui')
+
+local _call16 = Color3.fromRGB(25, 25, 30)
+local _call22 = Color3.fromRGB(240, 240, 240)
+
+Color3.fromRGB(100, 100, 100)
+
+local _call30 = Color3.fromRGB(235, 77, 75)
+
+Color3.fromRGB(75, 235, 100)
+
+local _call34 = Color3.fromRGB(60, 60, 65)
+local _call38 = Color3.fromRGB(255, 255, 255)
+local _ = genv.DiessonUI
+local _call48 = Instance.new('ScreenGui')
+
+_call48.Name = 'CompactDashboardUI'
+_call48.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+_call48.Parent = gethui()
+_call48.DisplayOrder = 999
+_call48.ResetOnSpawn = false
+
+local _ = fenv.syn
+
+genv.DiessonUI = _call48
+
+local _call57 = Instance.new('Frame')
+
+_call57.Visible = false
+_call57.ClipsDescendants = true
+_call57.Parent = _call48
+_call57.AnchorPoint = Vector2.new(0.5, 0.5)
+_call57.Name = 'MainFrame'
+_call57.Position = UDim2.new(0.5, 0, 0.5, 0)
+_call57.Size = UDim2.new(0, 500, 0, 300)
+_call57.BorderSizePixel = 0
+_call57.BackgroundColor3 = _call16
+
+local _call63 = Instance.new('TextButton')
+
+_call63.Visible = false
+_call63.AutoButtonColor = false
+_call63.Name = 'MinimizedWidget'
+_call63.Position = UDim2.new(0.1, 0, 0.1, 0)
+_call63.Parent = _call48
+_call63.Size = UDim2.new(0, 50, 0, 50)
+_call63.BorderSizePixel = 0
+_call63.BackgroundColor3 = _call16
+
+_call63:FindFirstChild('UICorner')
+_call63.UICorner:Destroy()
+
+local _call70 = Instance.new('UICorner')
+
+_call70.CornerRadius = UDim.new(0, 10)
+_call70.Parent = _call63
+
+_call63:FindFirstChild('UIStroke')
+_call63.UIStroke:Destroy()
+
+local _call79 = Instance.new('UIStroke')
+
+_call79.Color = _call34
+_call79.Thickness = 2
+_call79.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+_call79.Parent = _call63
+
+local _call85 = Instance.new('Frame')
+
+_call85.Parent = _call63
+_call85.BackgroundTransparency = 1
+_call85.Size = UDim2.new(1, 0, 1, 0)
+
+local _call95 = Instance.new('UIListLayout')
+
+_call95.VerticalAlignment = Enum.VerticalAlignment.Center
+_call95.FillDirection = Enum.FillDirection.Horizontal
+_call95.HorizontalAlignment = Enum.HorizontalAlignment.Center
+_call95.Parent = _call85
+_call95.Padding = UDim.new(0, 0)
+
+local _call101 = Instance.new('TextLabel')
+
+_call101.Font = Enum.Font.GothamBlack
+_call101.BackgroundTransparency = 1
+_call101.TextColor3 = _call22
+_call101.Parent = _call85
+_call101.Text = 'D'
+_call101.TextSize = 24
+_call101.Size = UDim2.new(0, 16, 0, 30)
+
+local _call107 = Instance.new('TextLabel')
+
+_call107.Font = Enum.Font.GothamBlack
+_call107.BackgroundTransparency = 1
+_call107.TextColor3 = Color3.fromRGB(88, 101, 242)
+_call107.Parent = _call85
+_call107.Text = 'L'
+_call107.TextSize = 24
+_call107.Size = UDim2.new(0, 16, 0, 30)
+
+local _call115 = Instance.new('Frame')
+
+_call115.AnchorPoint = Vector2.new(0.5, 0.5)
+_call115.BackgroundColor3 = _call16
+_call115.Name = 'IntroFrame'
+_call115.Position = UDim2.new(0.5, 0, 0.5, 0)
+_call115.Parent = _call48
+_call115.ZIndex = 2000
+_call115.BorderSizePixel = 0
+_call115.Size = UDim2.new(0, 500, 0, 300)
+
+_call115:FindFirstChild('UICorner')
+_call115.UICorner:Destroy()
+
+local _call122 = Instance.new('UICorner')
+
+_call122.CornerRadius = UDim.new(0, 10)
+_call122.Parent = _call115
+
+_call115:FindFirstChild('UIStroke')
+_call115.UIStroke:Destroy()
+
+local _call131 = Instance.new('UIStroke')
+
+_call131.Color = _call34
+_call131.Thickness = 2
+_call131.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+_call131.Parent = _call115
+
+local _call143 = Instance.new('TextLabel')
+
+_call143.TextColor3 = _call38
+_call143.Parent = _call115
+_call143.Text = "Diesson's OP LAGGER"
+_call143.AnchorPoint = Vector2.new(0.5, 0.5)
+_call143.Font = Enum.Font.GothamBlack
+_call143.BackgroundTransparency = 1
+_call143.Position = UDim2.new(0.5, 0, 0.5, 0)
+_call143.TextSize = 26
+_call143.Size = UDim2.new(1, 0, 0, 40)
+
+local _call151 = Instance.new('Frame')
+
+_call151.AnchorPoint = Vector2.new(0.5, 0.5)
+_call151.BackgroundTransparency = 1
+_call151.Position = UDim2.new(0.5, 0, 0.5, 25)
+_call151.Parent = _call115
+_call151.Size = UDim2.new(0, 250, 0, 4)
+_call151.BackgroundColor3 = Color3.fromRGB(20, 20, 25)
+
+_call151:FindFirstChild('UICorner')
+_call151.UICorner:Destroy()
+
+local _call158 = Instance.new('UICorner')
+
+_call158.CornerRadius = UDim.new(0, 2)
+_call158.Parent = _call151
+
+local _call164 = Instance.new('Frame')
+
+_call164.BackgroundTransparency = 1
+_call164.Parent = _call151
+_call164.Size = UDim2.new(0, 0, 1, 0)
+_call164.BorderSizePixel = 0
+_call164.BackgroundColor3 = Color3.fromRGB(88, 101, 242)
+
+_call164:FindFirstChild('UICorner')
+_call164.UICorner:Destroy()
+
+local _call171 = Instance.new('UICorner')
+
+_call171.CornerRadius = UDim.new(0, 2)
+_call171.Parent = _call164
+
+local _call183 = Instance.new('TextLabel')
+
+_call183.TextColor3 = _call38
+_call183.TextTransparency = 1
+_call183.Text = '0%'
+_call183.AnchorPoint = Vector2.new(0.5, 0.5)
+_call183.Font = Enum.Font.GothamBold
+_call183.BackgroundTransparency = 1
+_call183.Position = UDim2.new(0.5, 0, 1, 10)
+_call183.Parent = _call151
+_call183.TextSize = 11
+_call183.Size = UDim2.new(1, 0, 0, 15)
+
+task.spawn(function(_186, _186_2, _186_3, _186_4)
+    task.wait(1.3)
+
+    local _call196 = _call5:Create(_call143, TweenInfo.new(0.8, Enum.EasingStyle.Quart, Enum.EasingDirection.Out), {
+        TextSize = 20,
+        Position = UDim2.new(0.5, 0, 0.42, 0),
+    })
+
+    _call196:Play()
+
+    local _call202 = _call5:Create(_call151, TweenInfo.new(0.5), {BackgroundTransparency = 0})
+
+    _call202:Play()
+
+    local _call208 = _call5:Create(_call164, TweenInfo.new(0.5), {BackgroundTransparency = 0})
+
+    _call208:Play()
+
+    local _call214 = _call5:Create(_call183, TweenInfo.new(0.5), {TextTransparency = 0})
+
+    _call214:Play()
+    task.wait(0.6)
+
+    local _call224 = _call5:Create(_call164, TweenInfo.new(2, Enum.EasingStyle.Linear), {
+        Size = UDim2.new(1, 0, 1, 0),
+    })
+
+    _call224:Play()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    _call9.Heartbeat:Wait()
+
+    _call183.Text = '0%'
+
+    error('internal 557: <25ms: infinitelooperror>')
+end)
+_call57:FindFirstChild('UICorner')
+_call57.UICorner:Destroy()
+
+local _call426 = Instance.new('UICorner')
+
+_call426.CornerRadius = UDim.new(0, 10)
+_call426.Parent = _call57
+
+_call57:FindFirstChild('UIStroke')
+_call57.UIStroke:Destroy()
+
+local _call435 = Instance.new('UIStroke')
+
+_call435.Color = _call34
+_call435.Thickness = 2
+_call435.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+_call435.Parent = _call57
+
+local _call445 = Instance.new('Frame')
+
+_call445.AnchorPoint = Vector2.new(0.5, 0.5)
+_call445.Visible = false
+_call445.Name = 'ClosePopup'
+_call445.Position = UDim2.new(0.5, 0, 0.5, 0)
+_call445.Parent = _call48
+_call445.ZIndex = 3000
+_call445.Size = UDim2.new(0, 280, 0, 130)
+_call445.BackgroundColor3 = _call16
+
+_call445:FindFirstChild('UICorner')
+_call445.UICorner:Destroy()
+
+local _call452 = Instance.new('UICorner')
+
+_call452.CornerRadius = UDim.new(0, 10)
+_call452.Parent = _call445
+
+_call445:FindFirstChild('UIStroke')
+_call445.UIStroke:Destroy()
+
+local _call461 = Instance.new('UIStroke')
+
+_call461.Color = _call34
+_call461.Thickness = 2
+_call461.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+_call461.Parent = _call445
+
+local _call471 = Instance.new('TextLabel')
+
+_call471.TextWrapped = true
+_call471.TextColor3 = _call22
+_call471.Parent = _call445
+_call471.Text = 'Are you sure you want to close the ui?'
+_call471.Font = Enum.Font.GothamBold
+_call471.BackgroundTransparency = 1
+_call471.Position = UDim2.new(0, 15, 0, 15)
+_call471.TextSize = 14
+_call471.Size = UDim2.new(1, -30, 0, 50)
+
+local _call479 = Instance.new('TextButton')
+
+_call479.TextColor3 = _call22
+_call479.Parent = _call445
+_call479.Text = 'Yes'
+_call479.AutoButtonColor = true
+_call479.Font = Enum.Font.GothamBold
+_call479.Position = UDim2.new(0, 20, 1, -45)
+_call479.Size = UDim2.new(0, 110, 0, 32)
+_call479.TextSize = 12
+_call479.BackgroundColor3 = _call30
+
+_call479:FindFirstChild('UICorner')
+_call479.UICorner:Destroy()
+
+local _call486 = Instance.new('UICorner')
+
+_call486.CornerRadius = UDim.new(0, 6)
+_call486.Parent = _call479
+
+local _call496 = Instance.new('TextButton')
+
+_call496.TextColor3 = _call22
+_call496.Parent = _call445
+_call496.Text = 'No'
+_call496.AutoButtonColor = true
+_call496.Font = Enum.Font.GothamBold
+_call496.Position = UDim2.new(1, -130, 1, -45)
+_call496.Size = UDim2.new(0, 110, 0, 32)
+_call496.TextSize = 12
+_call496.BackgroundColor3 = Color3.fromRGB(40, 40, 45)
+
+_call496:FindFirstChild('UICorner')
+_call496.UICorner:Destroy()
+
+local _call503 = Instance.new('UICorner')
+
+_call503.CornerRadius = UDim.new(0, 6)
+_call503.Parent = _call496
+
+_call479.MouseButton1Click:Connect(function(_509, _509_2)
+    error('internal 557: <25ms: infinitelooperror>')
+end)
+_call496.MouseButton1Click:Connect(function(_514, _514_2, _514_3) end)
+
+local _call520 = Instance.new('Frame')
+
+_call520.Name = 'DragBar'
+_call520.Position = UDim2.new(0, 0, 0, 0)
+_call520.Parent = _call57
+_call520.Size = UDim2.new(1, 0, 0, 30)
+_call520.BorderSizePixel = 0
+_call520.BackgroundColor3 = Color3.fromRGB(20, 20, 25)
+
+local _call522 = Instance.new('UICorner')
+
+_call522.CornerRadius = UDim.new(0, 10)
+_call522.Parent = _call520
+
+local _call534 = Instance.new('UIPadding')
+
+_call534.PaddingTop = UDim.new(0, 0)
+_call534.PaddingBottom = UDim.new(0, 0)
+_call534.Parent = _call520
+_call534.PaddingLeft = UDim.new(0, 14)
+_call534.PaddingRight = UDim.new(0, 0)
+
+local _call546 = Instance.new('TextLabel')
+
+_call546.TextColor3 = Color3.fromRGB(220, 220, 225)
+_call546.Parent = _call520
+_call546.Text = 'Controller'
+_call546.Font = Enum.Font.GothamBold
+_call546.BackgroundTransparency = 1
+_call546.TextXAlignment = Enum.TextXAlignment.Left
+_call546.TextYAlignment = Enum.TextYAlignment.Center
+_call546.TextSize = 13
+_call546.Size = UDim2.new(0.6, 0, 1, 0)
+
+local _call554 = Instance.new('Frame')
+
+_call554.AnchorPoint = Vector2.new(1, 0)
+_call554.BackgroundTransparency = 1
+_call554.Position = UDim2.new(1, 0, 0, 0)
+_call554.Parent = _call520
+_call554.Size = UDim2.new(0, 90, 1, 0)
+
+local _call562 = Instance.new('TextButton')
+
+_call562.Position = UDim2.new(1, -45, 0, 0)
+_call562.Font = Enum.Font.GothamBold
+_call562.BackgroundTransparency = 1
+_call562.TextColor3 = _call30
+_call562.Parent = _call554
+_call562.Text = 'X'
+_call562.TextSize = 16
+_call562.Size = UDim2.new(0, 45, 1, 0)
+
+local _call570 = Instance.new('TextButton')
+
+_call570.Position = UDim2.new(1, -90, 0, 0)
+_call570.Font = Enum.Font.GothamBold
+_call570.BackgroundTransparency = 1
+_call570.TextColor3 = Color3.fromRGB(150, 150, 150)
+_call570.Parent = _call554
+_call570.Text = '-'
+_call570.TextSize = 24
+_call570.Size = UDim2.new(0, 45, 1, 0)
+
+_call562.MouseEnter:Connect(function(_574, _574_2, _574_3, _574_4, _574_5) end)
+_call562.MouseLeave:Connect(function(_578, _578_2, _578_3, _578_4, _578_5) end)
+_call562.MouseButton1Click:Connect(function(_582, _582_2, _582_3) end)
+_call570.MouseEnter:Connect(function(_586, _586_2) end)
+_call570.MouseLeave:Connect(function() end)
+
+local _call596 = Instance.new('Frame')
+
+_call596.Name = 'Sidebar'
+_call596.Position = UDim2.new(0, 0, 0, 30)
+_call596.Parent = _call57
+_call596.Size = UDim2.new(0, 130, 1, -30)
+_call596.BackgroundColor3 = Color3.fromRGB(32, 32, 38)
+
+_call596:FindFirstChild('UICorner')
+_call596.UICorner:Destroy()
+
+local _call603 = Instance.new('UICorner')
+
+_call603.CornerRadius = UDim.new(0, 10)
+_call603.Parent = _call596
+
+UDim.new(0, 15)
+UDim.new(0, 12)
+UDim.new(0, 12)
+UDim.new(0, 10)
+error('internal 557: <25ms: infinitelooperror>')
